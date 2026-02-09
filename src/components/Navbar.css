@@ -1,0 +1,62 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* Esto debería centrarlo verticalmente */
+  height: 90px; 
+  padding: 0 5%; 
+  background: rgba(0, 0, 0, 0.95);
+  border-bottom: 1px solid #d4af37;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  height: 100%; /* Ocupa el alto del navbar (50px) */
+}
+
+.logo-img {
+  height: 65px;  /* Ajusta este valor (ej. 30px o 40px) para que se vea fino */
+  width: auto;   /* Mantiene la proporción original */
+  object-fit: contain;
+  filter: drop-shadow(0 0 5px rgba(212, 175, 87, 0.3)); /* Un pequeño brillo dorado opcional */
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border: 1px solid #444;
+  padding: 6px 15px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.btn-primary {
+  background-color: #d4af37; /* Dorado Roma Bar */
+  color: black;              /* Letras negras para que resalten */
+  border: 1px solid #d4af37;
+  padding: 6px 15px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+  display: inline-block;     /* Asegura que se comporte como botón */
+}
+  
+  .logo img {
+  cursor: pointer; /* Cambia la flecha por la manito al pasar el mouse */
+  transition: opacity 0.3s;
+}
+
+.logo img:hover {
+  opacity: 0.8; /* Un pequeño efecto visual al pasar el mouse */
+}
